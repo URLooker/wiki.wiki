@@ -13,3 +13,6 @@ A: 默认展示30分钟的数据，时间可以在web配置文件中修改
 
 #### Q:agent 报 no found
 A: 很可能是agent和web组件的配置文件中 hostname 填写的不一致
+
+#### Q:urlooker默认多少秒发一次请求
+A: 60s一次，在配置文件中可以修改
