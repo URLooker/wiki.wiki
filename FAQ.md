@@ -18,5 +18,8 @@ A: 很可能是agent和web组件的配置文件中 hostname 填写的不一致
 A: 60s一次，在配置文件中可以修改
 
 #### Q:web的sql建表语句文件在哪里获取
-A: https://github.com/URLooker/web/blob/master/schema.sql
+A: https://github.com/710leo/urlooker/blob/master/sql/schema.sql
+
+#### Q:strconv.ParseInt: parsing "user": invalid syntax 创建团队报这个错
+A: 这个是前端兼容问题，暂时不好解决，换个浏览器即可
 
